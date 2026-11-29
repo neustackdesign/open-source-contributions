@@ -23,7 +23,20 @@ I worked as a Senior Product Designer on Kolibri, an offline-first learning plat
 
 ## Google Summer of Code
 
-My design-direction and review work covered six projects between 2023 and 2026: EPUB text colour selection, accessible sortable tables, Community Library submission and review, QTI authoring, QTI learner interactions, and accessible multi-select. See [Learning Equality's GSoC participation](https://learningequality.org/contributing-to-our-open-code-base/) and [2025 project archive](https://summerofcode.withgoogle.com/archive/2025/organizations/learning-equality). These project links establish organisational context; a search of public Learning Equality repositories found no individual design-review records from @tomiwaoLE for these projects, so none are claimed here.
+I gave product design direction to six Learning Equality Google Summer of Code projects between 2023 and 2026. Most of this work happened outside GitHub, so this section separates what can be checked publicly from what I report myself.
+
+| Year | Project | Public project record | Public GitHub record of my involvement |
+| --- | --- | --- | --- |
+| 2023 | EPUB text colour selection | [GSoC archive](https://summerofcode.withgoogle.com/archive/2023/projects/3V9w0tMx) | [Offer of help](https://github.com/learningequality/kolibri/pull/10877#issuecomment-1679184275) on the implementation PR; no design review |
+| 2024 | Accessible sortable table | [GSoC archive](https://summerofcode.withgoogle.com/archive/2024/projects/XhQkrvev) | None |
+| 2025 | Community Library submission and review | [GSoC archive](https://summerofcode.withgoogle.com/archive/2025/projects/9nSTd6ca) | None |
+| 2026 | QTI question authoring | [GSoC archive](https://summerofcode.withgoogle.com/archive/2026/projects/LXjNTcGk) | None |
+| 2026 | QTI learner interactions | [GSoC archive](https://summerofcode.withgoogle.com/archive/2026/projects/2xSSsGhK) | None |
+| 2026 | Accessible multi-select | [GSoC archive](https://summerofcode.withgoogle.com/archive/2026/projects/8sKsJQg7) | None |
+
+- **Verified:** each project ran under Learning Equality's GSoC programme in the year shown, during my time on the Kolibri design team.
+- **Self-reported:** my design direction on these projects. It is not documented in public.
+- **Not claimed:** formal GitHub PR reviews (@tomiwaoLE has none on these projects) and official GSoC mentorship (the archive does not list me as a mentor).
 
 ## Further work
 
