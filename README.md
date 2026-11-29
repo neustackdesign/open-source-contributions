@@ -2,7 +2,7 @@
 
 I worked as a Senior Product Designer on Kolibri, an offline-first learning platform. My design work covered content acquisition, assessment, school administration, accessibility and the existing 500+ component design system.
 
-**Identity:** [@tomiwaoLE](https://github.com/tomiwaoLE) is my Learning Equality account; see the project's [AUTHORS.md](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md). My active professional account is [@neustackdesign](https://github.com/neustackdesign).
+**Identity:** [@tomiwaoLE](https://github.com/tomiwaoLE) is my Learning Equality account; see the project's [AUTHORS.md](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md). My active professional account is [@neustackdesign](https://github.com/neustackdesign). Earlier independent work is under [@tomiwao](https://github.com/tomiwao).
 
 ## Directly attributable design discussions
 
